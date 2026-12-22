@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 Privacy Policy</title>
-<meta name="description" content="这些工具 App 不收集、不上传、不追踪任何用户数据。These utility apps don't collect, upload or track any user data.">
+<meta name="description" content="你的文件只在设备上处理，不上传。Your files are processed only on your device and are never uploaded.">
 <link rel="stylesheet" href="style.css">
 <script src="lang.js"></script>
 </head>
@@ -23,9 +23,9 @@
   <!-- ========== 简体中文 ========== -->
   <article lang="zh-Hans">
     <h1>隐私政策</h1>
-    <p class="meta">生效日期：2026 年 12 月 9 日</p>
+    <p class="meta">生效日期：2026 年 12 月 22 日</p>
 
-    <p>这份政策适用于<a href="#apps-zh">第 11 节</a>列出的所有 App（下称“本 App”）。它们都是在你的设备上运行的工具，不需要注册账号，也不会把你的文件或个人信息发送给我们。</p>
+    <p>这份政策适用于<a href="#apps-zh">第 11 节</a>列出的所有 App（下称“本 App”）。它们都是在你的设备上运行的工具，不需要注册账号，也不会把你的文件发送给我们。部分 App 会在出错时发送错误报告，用来改进功能，见<a href="#errors-zh">第 4 节</a>。</p>
 
     <section class="ledger" aria-labelledby="ledger-zh">
       <div class="seal" lang="zh-Hans" aria-hidden="true">本机<br>处理</div>
@@ -33,21 +33,22 @@
       <table>
         <tr><th scope="row">你处理的照片、视频、音频和其他文件</th><td><strong>不上传</strong>只在你的设备上读取和处理</td></tr>
         <tr><th scope="row">姓名、手机号、邮箱等账号信息</th><td><strong>不收集</strong>本 App 不需要注册或登录</td></tr>
-        <tr><th scope="row">位置、通讯录、设备标识符、IP 地址</th><td><strong>不收集</strong></td></tr>
-        <tr><th scope="row">使用统计、广告追踪</th><td><strong>不收集</strong>不接入任何第三方统计、广告或追踪 SDK</td></tr>
+        <tr><th scope="row">位置、通讯录</th><td><strong>不收集</strong></td></tr>
+        <tr><th scope="row">错误报告</th><td><strong>仅部分 App</strong>崩溃和功能出错的原因，不含文件名和文件内容，见<a href="#errors-zh">第 4 节</a></td></tr>
+        <tr><th scope="row">使用习惯、广告追踪</th><td><strong>不收集</strong>不记录你在 App 里做了什么，不接入广告或追踪 SDK</td></tr>
         <tr><th scope="row">付款信息</th><td><strong>接触不到</strong>如有付费项目，付款由 Apple 处理</td></tr>
       </table>
-      <p class="note">在 App Store 的“App 隐私”标签中，本 App 标注为“未收集数据”。</p>
+      <p class="note">在 App Store 的“App 隐私”标签中，不发送错误报告的 App 标注为“未收集数据”，发送的标注为“未与你关联的数据”。</p>
     </section>
 
     <section>
       <h2>1. 我们收集哪些信息</h2>
-      <p>无。本 App 不收集、不存储、不上传任何个人信息或使用数据，包括但不限于：姓名、邮箱、手机号、设备标识符、IP 地址、位置、通讯录、你处理的文件、使用统计和崩溃日志。我们也没有用来接收这些信息的服务器。</p>
+      <p>我们不收集你的姓名、邮箱、手机号、位置、通讯录、你处理的文件，也不记录你在 App 里做了什么。唯一会发送出去的是部分 App 的错误报告和启动记录，内容和用途见<a href="#errors-zh">第 4 节</a>。</p>
     </section>
 
     <section>
       <h2>2. 你的文件在哪里处理</h2>
-      <p>你选择或拖入的文件，只在你的设备上读取和处理。处理时可能会读到文件里附带的信息，例如照片的拍摄时间和地点；这些信息同样只在本机使用（例如按你的选择把它们清除），不会发送出去。</p>
+      <p>你选择或拖入的文件，只在你的设备上读取和处理。处理时可能会读到文件里附带的信息，例如照片的拍摄时间和地点；这些信息同样只在本机使用（例如按你的选择把它们清除），不会发送出去，也不会写进错误报告。</p>
       <p>处理结果保存在你指定的位置，例如相册、“文件”App 或你选择的文件夹。处理过程中产生的临时文件只放在本 App 自己的存储空间里，删除 App 时会一并清除。</p>
       <p>你的设置（例如画质、保存位置）保存在本机，供下次打开时使用。</p>
     </section>
@@ -56,7 +57,8 @@
       <h2>3. 权限说明</h2>
       <p>本 App 只在用到某项功能时才请求对应的系统权限，并且只把它用于这项功能。可能用到的权限有：</p>
       <ul>
-        <li><strong>照片</strong>：把处理结果存入相册。从相册选择内容时，通常使用系统自带的照片选择器，本 App 只能拿到你选中的那几项。</li>
+        <li><strong>照片</strong>：把处理结果存入相册。从相册选择内容时，通常使用系统自带的照片选择器，本 App 只能拿到你选中的那几项。个别功能（例如清理相册）需要读取整个相册，用来找出占地方的和重复的照片，并在你确认后替换或删除你选中的那几项；照片只在本机比对，不会发送出去。</li>
+        <li><strong>通知</strong>：任务做完时提醒你，可以不开。</li>
         <li><strong>文件和文件夹</strong>：读写你选中或拖入的文件，以及你指定的保存位置。Mac 版运行在 Apple App 沙盒中，只能访问你授权过的位置；为了下次还能写入，授权会以安全书签的形式保存在本机。</li>
         <li><strong>相机、麦克风</strong>：只有提供拍摄或录音功能的 App 才会请求。</li>
         <li><strong>屏幕录制、辅助功能、输入监控</strong>（Mac）：只有截图、录屏类 App 才会请求，分别用于截取屏幕画面、自动滚动页面、录屏时显示按下的按键。画面和按键只在本机处理。</li>
@@ -65,8 +67,18 @@
     </section>
 
     <section>
-      <h2>4. 网络连接</h2>
-      <p>本 App 的功能不需要联网，也不会向我们发送任何内容。个别 App 提供“打开第三方网页”的功能（例如用谷歌翻译翻译一段文字，见<a href="#apps-zh">第 11 节</a>），只有你主动点击时才会打开，这时内容由你直接发给该网站，适用该网站的隐私政策，不经过我们。如果某个 App 以后需要联网（例如下载额外的组件），我们会先更新这份政策，写明联网的内容和用途。</p>
+      <h2 id="errors-zh">4. 网络连接和错误报告</h2>
+      <p>本 App 的功能不需要联网，没有网络也能正常使用。个别 App 提供“打开第三方网页”的功能（例如用谷歌翻译翻译一段文字，见<a href="#apps-zh">第 11 节</a>），只有你主动点击时才会打开，这时内容由你直接发给该网站，适用该网站的隐私政策，不经过我们。</p>
+      <p><a href="#apps-zh">第 11 节</a>里写明会发送错误报告的 App 只为一件事联网：把崩溃和功能出错的情况发送给我们，用来找出问题、改进功能。为了算出崩溃的比例，App 启动时也会发送一条启动记录。这些都是默认发送的。</p>
+      <p>发送的内容包括（启动记录只有后两项和启动时间）：</p>
+      <ul>
+        <li>出错的功能、原因和程序运行到的位置；</li>
+        <li>所处理文件的格式、数量和大小，以及选择的输出格式；</li>
+        <li>App 版本、设备型号、系统版本、内存和存储空间等设备状态；</li>
+        <li>一个设备标识（Apple 提供的 IDFV），用来区分是一台设备反复出错，还是很多设备都出错。它不能识别到你本人，删除我们的所有 App 后会重置。</li>
+      </ul>
+      <p>错误报告<strong>不包括</strong>你的文件、文件名、文件所在位置、照片里的时间和地点，也不包括姓名、账号等能识别你身份的信息。我们不用它做广告或追踪。</p>
+      <p>错误报告由第三方服务腾讯 Bugly（深圳市腾讯计算机系统有限公司）代我们接收和保存。和其他联网服务一样，它在接收时会看到你的 IP 地址。详见 <a href="https://privacy.qq.com/document/preview/fc748b3d96224fdb825ea79e132c1a56" target="_blank" rel="noopener">Bugly SDK 个人信息保护规则</a>。</p>
     </section>
 
     <section>
@@ -87,17 +99,17 @@
 
     <section>
       <h2>8. 儿童隐私</h2>
-      <p>本 App 不收集任何人的个人信息，包括 14 周岁（或你所在地区规定的年龄）以下的儿童。</p>
+      <p>本 App 不要求任何人提供个人信息，包括 14 周岁（或你所在地区规定的年龄）以下的儿童。错误报告里也没有能识别身份的信息。</p>
     </section>
 
     <section>
       <h2>9. 你的权利</h2>
-      <p>由于我们不收集也不持有你的数据，没有需要查询、更正、导出或删除的个人信息。删除 App 即可清除它在你设备上保存的设置和临时文件；你也可以随时在系统设置中收回已授予的权限。对于你发给我们的邮件，你可以随时要求查询或删除。</p>
+      <p>我们不持有能识别你身份的数据，错误报告也对应不到具体的人。对错误报告有疑问，或者不希望发送，可以发邮件联系我们；删除 App 后就不会再发送。删除 App 也会清除它在你设备上保存的设置和临时文件；你也可以随时在系统设置中收回已授予的权限。对于你发给我们的邮件，你可以随时要求查询或删除。</p>
     </section>
 
     <section>
       <h2>10. 政策更新和联系方式</h2>
-      <p>如果这份政策有变化，我们会更新本页，并修改顶部的生效日期。如果变化涉及开始收集数据，我们会在 App 内另行告知，并在收集前征得你的同意。</p>
+      <p>如果这份政策有变化，我们会更新本页，并修改顶部的生效日期。</p>
       <p>对这份政策有任何疑问，请发邮件至 <a href="mailto:345499860@qq.com">345499860@qq.com</a>，我们通常会在 3 个工作日内回复。</p>
     </section>
 
@@ -109,11 +121,11 @@
           <p class="platforms">iPhone、iPad、Mac</p>
           <dl>
             <dt>iPhone、iPad</dt>
-            <dd>添加到相册（保存处理结果）。从相册选择用的是系统照片选择器，不需要授权。</dd>
+            <dd>添加到相册（保存处理结果）。从相册选择用的是系统照片选择器，不需要授权。“清理相册”需要读写相册，用来找出占地方的和重复的照片，并替换或删除你选中的那几项。通知（任务做完时提醒，可选）。</dd>
             <dt>Mac</dt>
             <dd>你选择或拖入的文件和文件夹，以及默认保存位置“影片”文件夹。</dd>
             <dt>联网</dt>
-            <dd>不联网</dd>
+            <dd>功能都不需要联网。iPhone、iPad 版发送错误报告；Mac 版不联网，不发送。</dd>
           </dl>
         </li>
         <li>
@@ -133,9 +145,9 @@
   <!-- ========== English ========== -->
   <article lang="en">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: December 9, 2026</p>
+    <p class="meta">Effective date: December 22, 2026</p>
 
-    <p>This policy covers every app listed in <a href="#apps-en">section 11</a> (“the app”). They are tools that run on your device. They don't need an account, and they never send your files or personal information to us.</p>
+    <p>This policy covers every app listed in <a href="#apps-en">section 11</a> (“the app”). They are tools that run on your device. They don't need an account, and they never send your files to us. Some apps send an error report when something goes wrong, so we can fix it; see <a href="#errors-en">section 4</a>.</p>
 
     <section class="ledger" aria-labelledby="ledger-en">
       <div class="seal" lang="en" aria-hidden="true">On-device<br>only</div>
@@ -143,21 +155,22 @@
       <table>
         <tr><th scope="row">Photos, videos, audio and other files you process</th><td><strong>Never uploaded</strong>Read and processed only on your device</td></tr>
         <tr><th scope="row">Name, phone number, email and other account details</th><td><strong>Not collected</strong>The app has no sign-up or sign-in</td></tr>
-        <tr><th scope="row">Location, contacts, device identifiers, IP address</th><td><strong>Not collected</strong></td></tr>
-        <tr><th scope="row">Usage analytics, ad tracking</th><td><strong>Not collected</strong>No third-party analytics, advertising or tracking SDKs</td></tr>
+        <tr><th scope="row">Location, contacts</th><td><strong>Not collected</strong></td></tr>
+        <tr><th scope="row">Error reports</th><td><strong>Some apps only</strong>Why the app crashed or a feature failed, without file names or contents; see <a href="#errors-en">section 4</a></td></tr>
+        <tr><th scope="row">Usage habits, ad tracking</th><td><strong>Not collected</strong>We don't record what you do in the app, and there are no advertising or tracking SDKs</td></tr>
         <tr><th scope="row">Payment details</th><td><strong>Never seen by us</strong>Any purchase is handled by Apple</td></tr>
       </table>
-      <p class="note">On the App Store privacy label, the app is listed as “Data Not Collected”.</p>
+      <p class="note">On the App Store privacy label, apps that don't send error reports are listed as “Data Not Collected”, and apps that do as “Data Not Linked to You”.</p>
     </section>
 
     <section>
       <h2>1. Information we collect</h2>
-      <p>None. The app does not collect, store or transmit any personal information or usage data, including names, email addresses, phone numbers, device identifiers, IP addresses, location, contacts, the files you process, usage statistics or crash logs. We don't run a server that could receive any of it.</p>
+      <p>We don't collect your name, email address, phone number, location, contacts or the files you process, and we don't record what you do in the app. The only things sent from your device are the error reports and launch records of some apps. <a href="#errors-en">Section 4</a> explains what they contain and why.</p>
     </section>
 
     <section>
       <h2>2. Where your files are processed</h2>
-      <p>Files you pick or drag in are read and processed only on your device. Processing may read information stored inside a file, such as when and where a photo was taken. That information is also used only on your device (for example, to remove it when you ask) and is never sent anywhere.</p>
+      <p>Files you pick or drag in are read and processed only on your device. Processing may read information stored inside a file, such as when and where a photo was taken. That information is also used only on your device (for example, to remove it when you ask). It is never sent anywhere or included in error reports.</p>
       <p>Results are saved where you choose, such as your photo library, the Files app or a folder you select. Temporary files created during processing stay in the app's own storage and are removed when you delete the app.</p>
       <p>Your settings, such as quality and save location, are kept on your device for next time.</p>
     </section>
@@ -166,7 +179,8 @@
       <h2>3. Permissions</h2>
       <p>The app asks for a system permission only when you use the feature that needs it, and uses it only for that feature. Permissions an app may ask for:</p>
       <ul>
-        <li><strong>Photos</strong>: to save results to your photo library. To pick items from your library, the app normally uses the system photo picker, which gives it only the items you select.</li>
+        <li><strong>Photos</strong>: to save results to your photo library. To pick items from your library, the app normally uses the system photo picker, which gives it only the items you select. A few features (such as Clean Up Photos) need to read the whole library to find large and duplicate photos, and to replace or delete the ones you select once you confirm. Photos are compared only on your device and are never sent anywhere.</li>
+        <li><strong>Notifications</strong>: to tell you when a task has finished. Optional.</li>
         <li><strong>Files and folders</strong>: to read and write the files you pick or drag in, and the save location you choose. The Mac version runs in the Apple App Sandbox and can reach only the places you allow. To keep saving there next time, it stores that permission on your Mac as a security-scoped bookmark.</li>
         <li><strong>Camera and microphone</strong>: asked for only by apps that record video or audio.</li>
         <li><strong>Screen Recording, Accessibility and Input Monitoring</strong> (Mac): asked for only by screenshot and screen-recording apps, to capture the screen, scroll pages automatically, and show the keys you press in a recording. What is captured stays on your Mac.</li>
@@ -175,8 +189,18 @@
     </section>
 
     <section>
-      <h2>4. Network connections</h2>
-      <p>The app's features work without an internet connection, and it never sends anything to us. A few apps can open a third-party website for you (for example, to translate some text with Google Translate; see <a href="#apps-en">section 11</a>). This happens only when you click it, the content goes straight from you to that website under its own privacy policy, and it never passes through us. If an app ever needs to go online (for example, to download an extra component), we'll update this policy first to explain what is sent and why.</p>
+      <h2 id="errors-en">4. Network connections and error reports</h2>
+      <p>The app's features work without an internet connection. A few apps can open a third-party website for you (for example, to translate some text with Google Translate; see <a href="#apps-en">section 11</a>). This happens only when you click it, the content goes straight from you to that website under its own privacy policy, and it never passes through us.</p>
+      <p>Apps listed in <a href="#apps-en">section 11</a> as sending error reports go online for one reason: to tell us when the app crashes or a feature fails, so we can find the problem and improve the app. To work out how often crashes happen, the app also sends a launch record each time it starts. Both are sent by default.</p>
+      <p>What is sent (a launch record has only the last two items and the launch time):</p>
+      <ul>
+        <li>the feature that failed, the reason, and where in the program it happened;</li>
+        <li>the format, number and size of the files being processed, and the output format chosen;</li>
+        <li>the app version, device model, system version, and device state such as memory and storage space;</li>
+        <li>a device identifier provided by Apple (IDFV), which tells us whether one device failed many times or many devices failed once. It can't identify you, and it resets when you delete all of our apps.</li>
+      </ul>
+      <p>An error report <strong>never contains</strong> your files, their names or locations, when and where a photo was taken, or your name, account or anything else that identifies you. We don't use error reports for advertising or tracking.</p>
+      <p>Error reports are received and stored for us by a third-party service, Tencent Bugly (Shenzhen Tencent Computer Systems Co., Ltd.). Like any online service, it can see your IP address when it receives a report. See the <a href="https://privacy.qq.com/document/preview/fc748b3d96224fdb825ea79e132c1a56" target="_blank" rel="noopener">Bugly SDK personal information protection rules</a> (in Chinese).</p>
     </section>
 
     <section>
@@ -197,17 +221,17 @@
 
     <section>
       <h2>8. Children's privacy</h2>
-      <p>The app doesn't collect personal information from anyone, including children under 13 (or the age set by the law where you live).</p>
+      <p>The app doesn't ask anyone for personal information, including children under 13 (or the age set by the law where you live). Error reports contain nothing that identifies a person.</p>
     </section>
 
     <section>
       <h2>9. Your rights</h2>
-      <p>Because we don't collect or hold your data, there is no personal information to access, correct, export or delete. Deleting the app removes the settings and temporary files it kept on your device, and you can take back any permission in your system settings at any time. For emails you've sent us, you can ask us at any time what we have or to delete it.</p>
+      <p>We hold no data that identifies you, and an error report can't be traced to a person. If you have questions about error reports or don't want to send them, email us; once you delete the app, no more are sent. Deleting the app also removes the settings and temporary files it kept on your device, and you can take back any permission in your system settings at any time. For emails you've sent us, you can ask us at any time what we have or to delete it.</p>
     </section>
 
     <section>
       <h2>10. Changes and contact</h2>
-      <p>If this policy changes, we'll update this page and the effective date at the top. If a change means we would start collecting data, we'll tell you in the app and ask for your consent before collecting anything.</p>
+      <p>If this policy changes, we'll update this page and the effective date at the top.</p>
       <p>Questions about this policy? Email <a href="mailto:345499860@qq.com">345499860@qq.com</a>. We usually reply within 3 business days.</p>
     </section>
 
@@ -219,11 +243,11 @@
           <p class="platforms">iPhone, iPad, Mac</p>
           <dl>
             <dt>iPhone, iPad</dt>
-            <dd>Add to photo library (to save results). Picking from your library uses the system photo picker and needs no permission.</dd>
+            <dd>Add to photo library (to save results). Picking from your library uses the system photo picker and needs no permission. Clean Up Photos needs read and write access to your library to find large and duplicate photos and to replace or delete the ones you select. Notifications (to tell you when a task has finished, optional).</dd>
             <dt>Mac</dt>
             <dd>Files and folders you pick or drag in, plus the default save location, your Movies folder.</dd>
             <dt>Network</dt>
-            <dd>Never goes online</dd>
+            <dd>No feature needs the internet. The iPhone and iPad version sends error reports. The Mac version never goes online and sends none.</dd>
           </dl>
         </li>
         <li>
